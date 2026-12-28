@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "cloud-cost-analyzer",
   "displayName": "Cloud Cost Analyzer",
-  "version": "1.0.2",
-  "description": "Multi-cloud FinOps & cost intelligence for AWS, GCP, Azure, Cloudflare, and OpenRouter — audit spend, triage savings, and run pre-deploy What-If checks.",
+  "version": "1.0.3",
+  "description": "Multi-cloud FinOps & cost intelligence — audit infrastructure spend, detect waste, forecast costs, and run pre-deploy What-If checks.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Audit my multi-cloud spend and surface the top savings recommendations",
