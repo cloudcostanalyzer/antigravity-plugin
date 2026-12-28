@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cloud-cost-analyzer",
+  "displayName": "Cloud Cost Analyzer",
+  "version": "1.0.0",
+  "description": "Multi-cloud FinOps & cost intelligence for AWS, GCP, Azure, Cloudflare, and OpenRouter — audit spend, triage savings, and run pre-deploy What-If checks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my multi-cloud spend and surface the top savings recommendations",
+    "Run a pre-deploy What-If cost estimate for my current infrastructure changes",
+    "Review my cloud cost forecast, active budgets, and Kubernetes workload spend"
+  ],
+  "author": {
+    "name": "Cloud Cost Analyzer",
+    "url": "https://cloudcostanalyzer.app"
+  },
+  "homepage": "https://cloudcostanalyzer.app",
+  "repository": "https://github.com/cloudcostanalyzer/antigravity-plugin",
+  "license": "MIT",
+  "keywords": [
+    "finops",
+    "cloud-cost",
+    "aws",
+    "gcp",
+    "azure",
+    "cloudflare",
+    "kubernetes",
+    "cost-optimization"
+  ]
+}

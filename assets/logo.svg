@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" fill="none">
+  <style>
+    .outer { stroke: #1E214E; }
+    .inner { stroke: #1E214E; }
+    @media (prefers-color-scheme: dark) {
+      .outer { stroke: #FFFFFF; }
+      .inner { stroke: #D5F7A7; }
+    }
+  </style>
+  <path class="outer" d="M23.5 9.2A11.5 11.5 0 1 0 23.5 22.8" stroke-width="3.8" stroke-linecap="round"/>
+  <path class="inner" d="M19.8 12.6A6.2 6.2 0 1 0 19.8 19.4" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="24" cy="16" r="2.9" fill="#FF715E"/>
+</svg>
